@@ -143,10 +143,8 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.control_privapp_permissions=log
 
-ifneq ($(TARGET_DISABLE_LINEAGE_SDK), true)
 # Lineage SDK
 include vendor/lineage/config/lineage_sdk_common.mk
-endif
 
 ART_BUILD_TARGET_NDEBUG := false
 ART_BUILD_TARGET_DEBUG := false
@@ -340,7 +338,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
 endif
 
 PRODUCT_DEXPREOPT_SPEED_APPS += \
-    AppLocker \
+    AxSandbox \
     GameSpace \
     Launcher3QuickStep \
     Settings \
